@@ -1,6 +1,14 @@
+The Integration and configuration steps are:
+1. Install a weather forecast integration
+2. Define Home Assistant helpers needed by the blueprint 
+3. Install an optional logging file to track the operation of the irrigation automation 
+4. Install the blueprint and script
+5. Create a dashboard
+6. Create an automation to actually do the work
+7. Test the automation  
 
 
-### 4. Install a weather forecast integration
+### 1. Install a weather forecast integration
 
 You can use any weather forecast integration that provides the forecast precipitation for the following day in the usual format. They have a standard data interface for Home Assistant.
 I use the Norwegian Meterologisk Institutt integration.
@@ -8,7 +16,7 @@ I use the Norwegian Meterologisk Institutt integration.
 ![Screenshot 2024-12-06 at 13 12 36](https://github.com/user-attachments/assets/80bd602d-23fc-4698-b1d3-18585f950a3e)
 
 
-### 5. Define Home Assistant helpers needed by the blueprint  
+### 2. Define Home Assistant helpers needed by the blueprint  
 
 The following are required for each zone, though you can share over some or all zones if you want to contrain those zones to the same values: 
 
@@ -22,23 +30,23 @@ The following are required for each zone, though you can share over some or all 
 In addition a single timer helper is required, which the blueprint will use to time the watering (only one zone at a time is watered so onşt one timer is requıred).  
 
 
-## 6. Install an optional logging file to track the operation of the irrigation automation 
+## 3. Install an optional logging file to track the operation of the irrigation automation 
 
 If logging of the garden watering history is required, then 
 1. Install my [logfile_entry script package](https://github.com/AndySymons/HEATHER-Home-Heating-Control-for-Home-Assistant-/blob/Version-2.x/Package%20scripts/logfile_entry.yaml) 
 2. Define the logfile notification service using the [Home Assistant File integration](https://www.home-assistant.io/integrations/file/), which must therefore be installed first if you do not already have it.
 
 
-## 7. Install the GAIL Garden Irrigation blueprint and required script 
+## 4. Install the GAIL Garden Irrigation blueprint and required script 
 
 -- Under construction -- 
 
-## 8. Create a garden irrigaton dashboard
+## 5. Create a garden irrigaton dashboard
 
 -- Under construction -- 
 
 
-## 9. Create an automation to actually do the work
+## 6. Create an automation to actually do the work
 
 -- Under construction -- 
 
@@ -51,7 +59,7 @@ In addition to the helpers already above, the blueprint takes the following as c
 - The threshold forecast precipitation deemed sufficient that no irrigation will be required, in millimetres (default 25). 
 - The garden irrgiation logfile notification service, if applicable, otherwise blank
 
-## 10. Test the automation
+## 7. Test the automation
 
 -- Under construction --  
 
