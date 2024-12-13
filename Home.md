@@ -6,6 +6,3 @@ The setup is described in steps, one Wiki page per step. See the index on the ri
 
 
 
----
-If you find any of the ideas in this repository useful, please [Buy Me a Coffee](https://buymeacoffee.com/andysymons)
-
